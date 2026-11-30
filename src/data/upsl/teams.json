@@ -2990,6 +2990,16 @@
   "logo": "logos/austin-villa-fc.png"
  },
  {
+  "id": "563251",
+  "name": "Black Hawk Forge",
+  "slug": "black-hawk-forge",
+  "conference": "Midwest West",
+  "division": "premier",
+  "upsl": "https://premier.upsl.com/teams/black-hawk-forge-563251/",
+  "logo_source": "https://upsl.com/wp-content/uploads/sites/5/2026/11/676497-1.jpg",
+  "logo": "logos/black-hawk-forge.png"
+ },
+ {
   "id": "846018",
   "name": "FC Minneapolis",
   "slug": "fc-minneapolis",
