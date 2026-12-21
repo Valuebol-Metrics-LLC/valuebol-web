@@ -1,4 +1,7 @@
 division,conference,season,date,time,home,away,home_score,away_score,venue,played,source
+premier,Midwest Central,2026 Fall,01/02/2027,TBD,Chicago Nation FC,Manu Ledesma Academy,,,National Round of 16 - TBD,False,https://premier.upsl.com/teams/chicago-nation-fc-430068/
+premier,Oregon,2026 Fall,01/02/2027,6:00 pm PT,Real San Juan SC,Deportivo Rose City,,,National Round of 16 @Placer Valley Sports Complex,False,https://premier.upsl.com/teams/deportivo-rose-city-58772/
+premier,KY - TN,2026 Fall,01/02/2027,TBD,Tennessee Tempo FC,South Carolina Surf,,,National Round of 16 - TBD,False,https://premier.upsl.com/teams/tennessee-tempo-fc-514627/
 premier,DMV South,2026 Fall,08/15/2026,4:00 pm PT,Alexandria United FC,Alexandria Reds,3,0,Limerick Field,True,https://premier.upsl.com/teams/alexandria-united-fc-170010/
 premier,DMV South,2026 Fall,08/15/2026,4:30 pm PT,Blue Ridge FC,Northern Virginia United,0,6,Horizons Edge Sports Campus,True,https://premier.upsl.com/teams/northern-virginia-united-470618/
 premier,New England,2026 Fall,08/15/2026,3:00 pm PT,Brockton FC United,Boston Street FC,3,2,Madison Park High School,True,https://premier.upsl.com/teams/brockton-fc-united-587381/
@@ -190,7 +193,7 @@ premier,American North,2026 Fall,09/09/2026,5:30 pm PT,Latin Power FC,Rosedale S
 premier,American North,2026 Fall,09/10/2026,6:00 pm PT,New York Braveheart SC,Red Hook Football Club,0,2,Floyd Bennett Sports Complex,True,https://premier.upsl.com/teams/red-hook-football-club-506555/
 premier,Florida Central,2026 Fall,09/10/2026,6:15 pm PT,O.F.C Barca,FC America Spurs,2,3,SoFive Winter Park,True,https://premier.upsl.com/teams/o-f-c-barca-250253/
 premier,DMV North,2026 Fall,09/10/2026,5:00 pm PT,Virginia Dream FC,Hub City Football Club,3,0,Meridian High School,True,https://premier.upsl.com/teams/virginia-dream-fc-616358/
-premier,Florida South - North,2026 Fall,09/11/2026,4:30 pm PT,Inter Miami CF U17,Palm Beach Flames SC,3,1,Florida Blue Training Center,True,https://premier.upsl.com/teams/inter-miami-cf-u17-140424/
+premier,Florida South - North,2026 Fall,09/11/2026,4:30 pm PT,Inter Miami CF U17,Palm Beach Flames SC,3,1,Florida Blue Training Center,True,https://premier.upsl.com/teams/palm-beach-flames-sc-17896/
 premier,DMV South,2026 Fall,09/11/2026,5:30 pm PT,Skyline Elite SC,Alexandria United FC,1,5,Charlottesville High School,True,https://premier.upsl.com/teams/skyline-elite-sc-662624/
 premier,SoCal Central Coast,2026 Fall,09/12/2026,5:00 pm PT,Academia de Fútbol Miguel Ponce,Costeños,1,4,Irvine Great Park,True,https://premier.upsl.com/teams/costenos-622564/
 premier,DMV South,2026 Fall,09/12/2026,4:00 pm PT,Alexandria Reds,Blue Ridge FC,2,0,Limerick Field,True,https://premier.upsl.com/teams/blue-ridge-fc-87240/
@@ -477,7 +480,7 @@ premier,Mid-Atlantic North,2026 Fall,09/27/2026,10:00 am PT,Emory FC,Cardinal FC
 premier,Florida South - South,2026 Fall,09/27/2026,3:00 pm PT,FC Miami City,Miami FC U20,1,4,Tropical Stadio,True,https://premier.upsl.com/teams/miami-fc-u20-66603/
 premier,American North,2026 Fall,09/27/2026,5:00 pm PT,FC Ulqini,NY Renegades FC,1,13,Fairview Park Athletic Field,True,https://premier.upsl.com/teams/ny-renegades-fc-894326/
 premier,Colorado,2026 Fall,09/27/2026,6:00 pm PT,Flatirons FC,GAM United Football Club,2,2,Superior Commons Field,True,https://premier.upsl.com/teams/gam-united-football-club-291749/
-premier,Florida South - North,2026 Fall,09/27/2026,4:30 pm PT,Florida Elite FC Wolves,Palm Beach Flames SC,3,5,UPSL Stadium,True,https://premier.upsl.com/teams/florida-elite-fc-wolves-463488/
+premier,Florida South - North,2026 Fall,09/27/2026,4:30 pm PT,Florida Elite FC Wolves,Palm Beach Flames SC,3,5,UPSL Stadium,True,https://premier.upsl.com/teams/palm-beach-flames-sc-17896/
 premier,Midwest Central,2026 Fall,09/27/2026,4:00 pm PT,Force Football Club,Berber City FC,0,3,The Mac,True,https://premier.upsl.com/teams/force-football-club-745489/
 premier,Texas South,2026 Fall,09/27/2026,5:00 pm PT,GFI Central,SVD Beaumont,1,1,GFI Fields,True,https://premier.upsl.com/teams/svd-beaumont-102108/
 premier,New England,2026 Fall,09/27/2026,4:00 pm PT,Hartford Athletic II,Boston Emeralds FC,0,1,Trinity Health Stadium,True,https://premier.upsl.com/teams/hartford-athletic-ii-831745/
@@ -638,7 +641,7 @@ premier,Texas South,2026 Fall,10/09/2026,6:00 pm PT,GFI Academy,SVD Beaumont,3,0
 premier,Florida South - South,2026 Fall,10/09/2026,4:30 pm PT,Inter Miami CF Academy,Empire SC,5,0,Florida Blue Training Center,True,https://premier.upsl.com/teams/inter-miami-cf-academy-475939/
 premier,Florida South - North,2026 Fall,10/09/2026,4:30 pm PT,Inter Miami CF U17,Rush Select Academy,3,2,Florida Blue Trainign Center,True,https://premier.upsl.com/teams/rush-select-academy-613009/
 premier,Georgia East,2026 Fall,10/09/2026,5:00 pm PT,Kalonji Pro-Profile,LSA Mustangs,3,2,Rock Springs Park,True,https://premier.upsl.com/teams/lsa-mustangs-778330/
-premier,Florida South - North,2026 Fall,10/09/2026,5:30 pm PT,Palm Beach Flames SC,Florida Badgers FC,2,4,UPSL Stadium,True,https://premier.upsl.com/teams/florida-badgers-fc-553240/
+premier,Florida South - North,2026 Fall,10/09/2026,5:30 pm PT,Palm Beach Flames SC,Florida Badgers FC,2,4,UPSL Stadium,True,https://premier.upsl.com/teams/palm-beach-flames-sc-17896/
 premier,Mountain West,2026 Fall,10/09/2026,7:00 pm PT,Provo Utah FC,Provo Athletic Club,4,0,Lakeside Sports Park,True,https://premier.upsl.com/teams/provo-utah-fc-429398/
 premier,Georgia West,2026 Fall,10/09/2026,TBD,Red Top Soccer Club,LAX FC,3,0,TBD,True,https://premier.upsl.com/teams/red-top-soccer-club-223381/
 premier,Gulf Coast,2026 Fall,10/10/2026,6:30 pm PT,1859 FC,Nola Wolves FC,1,0,Pan American Stadium,True,https://premier.upsl.com/teams/nola-wolves-fc-585029/
@@ -914,7 +917,7 @@ premier,DMV North,2026 Fall,10/22/2026,TBD,Arlington SA,Doradus FC,0,1,Thomas Je
 premier,American South - Garden,2026 Fall,10/22/2026,6:00 pm PT,Ironbound SCP,Five Rivers SC,2,2,Eddie Moraes Stadium,True,https://premier.upsl.com/teams/ironbound-scp-863853/
 premier,Florida West,2026 Fall,10/23/2026,4:00 pm PT,Clearwater Chargers SC,Shock City FC,1,5,Glen Oaks Park,True,https://premier.upsl.com/teams/shock-city-fc-478282/
 premier,Florida South - South,2026 Fall,10/23/2026,4:30 pm PT,Inter Miami CF Academy,Florida Soccer Soldiers,1,1,Florida Blue Training Center,True,https://premier.upsl.com/teams/inter-miami-cf-academy-475939/
-premier,Florida South - North,2026 Fall,10/23/2026,4:30 pm PT,Inter Miami CF U17,Palm Beach Flames SC,3,2,Florida Blue Training Center,True,https://premier.upsl.com/teams/inter-miami-cf-u17-140424/
+premier,Florida South - North,2026 Fall,10/23/2026,4:30 pm PT,Inter Miami CF U17,Palm Beach Flames SC,3,2,Florida Blue Training Center,True,https://premier.upsl.com/teams/palm-beach-flames-sc-17896/
 premier,Gulf Coast,2026 Fall,10/23/2026,5:30 pm PT,Uptown United,1859 FC,2,2,Pan American Stadium,True,https://premier.upsl.com/teams/uptown-united-66469/
 premier,Texas Central - San Antonio,2026 Fall,10/24/2026,5:00 pm PT,210 FC,Quickplay FC,10,0,CE Soccer Complex,True,https://premier.upsl.com/teams/quickplay-fc-944140/
 premier,Texas Central - Austin,2026 Fall,10/24/2026,5:00 pm PT,ATX Blues,LTFC,0,2,T&C Sports,True,https://premier.upsl.com/teams/ltfc-791990/
@@ -1158,7 +1161,7 @@ premier,Florida Central,2026 Fall,11/07/2026,11:00 am PT,Montverde Academy,Emera
 premier,American North,2026 Fall,11/07/2026,4:30 pm PT,NY Renegades FC,New York Braveheart SC,5,1,SUSA Sports Compelx,True,https://premier.upsl.com/teams/new-york-braveheart-sc-231208/
 premier,Mid-Atlantic North,2026 Fall,11/07/2026,4:00 pm PT,Neuse River FA,Cardinal FC,4,1,Clayton High School,True,https://premier.upsl.com/teams/neuse-river-fa-929108/
 premier,Florida Central,2026 Fall,11/07/2026,5:00 pm PT,O.F.C Barca,Harbor City FC,1,2,Airport Lakes Park,True,https://premier.upsl.com/teams/o-f-c-barca-250253/
-premier,Florida South - North,2026 Fall,11/07/2026,4:45 pm PT,Palm Beach Flames SC,Florida Elite FC Wolves,7,3,Gardens District Russo Field 9,True,https://premier.upsl.com/teams/florida-elite-fc-wolves-463488/
+premier,Florida South - North,2026 Fall,11/07/2026,4:45 pm PT,Palm Beach Flames SC,Florida Elite FC Wolves,7,3,Gardens District Russo Field 9,True,https://premier.upsl.com/teams/palm-beach-flames-sc-17896/
 premier,American South - Keystone,2026 Fall,11/07/2026,11:00 am PT,Philadelphia Lone Star FC,Philadelphia Union III,1,1,Joh Bartram High School | American South Keystone Final,True,https://premier.upsl.com/teams/philadelphia-union-iii-149039/
 premier,Florida South - South,2026 Fall,11/07/2026,2:00 pm PT,Plantation FC,Florida Soccer Soldiers,0,2,Pine Island Park,True,https://premier.upsl.com/teams/plantation-fc-241834/
 premier,Mid-Atlantic North,2026 Fall,11/07/2026,4:00 pm PT,Pro-finish Management FC,Combine Academy,0,0,OrthoCarolina Sportsplex,True,https://premier.upsl.com/teams/pro-finish-management-fc-850141/
@@ -1433,7 +1436,7 @@ premier,SoCal Central Coast,2026 Fall,11/29/2026,6:00 pm PT,AV ALTA FC Academy,D
 premier,Texas South,2026 Fall,11/29/2026,6:30 pm PT,Aspire FC Lions,Katy Jaguars FC,0,3,Union Park,True,https://premier.upsl.com/teams/katy-jaguars-fc-18142/
 premier,Washington,2026 Fall,11/29/2026,6:30 pm PT,Bellevue Athletic,Strangers United FC,1,2,Bellevue College Soccer Field,True,https://premier.upsl.com/teams/strangers-united-fc-777455/
 premier,Florida South - South,2026 Fall,11/29/2026,4:00 pm PT,FC Miami City,Empire SC,0,0,UPSL Stadium,True,https://premier.upsl.com/teams/fc-miami-city-477400/
-premier,Florida South - North,2026 Fall,11/29/2026,4:00 pm PT,Florida Badgers FC,Palm Beach Flames SC,0,1,Ezell Hester Center,True,https://premier.upsl.com/teams/florida-badgers-fc-553240/
+premier,Florida South - North,2026 Fall,11/29/2026,4:00 pm PT,Florida Badgers FC,Palm Beach Flames SC,0,1,Ezell Hester Center,True,https://premier.upsl.com/teams/palm-beach-flames-sc-17896/
 premier,Florida West,2026 Fall,11/29/2026,1:00 pm PT,Florida Celtic SC,SWFL SC,6,2,Belcher Soccer Complex,True,https://premier.upsl.com/teams/swfl-sc-818612/
 premier,West Texas - New Mexico,2026 Fall,11/29/2026,TBD,Locomotive FC,Locomotive FC II,3,0,West TX-NM Final,True,https://premier.upsl.com/teams/el-paso-locomotive-fc-ii-657624/
 premier,New England,2026 Fall,11/29/2026,1:00 pm PT,NY Renegades FC,Boston Emeralds FC,3,1,Floyd Bennett Sports Complex,True,https://premier.upsl.com/teams/boston-emeralds-fc-607565/
@@ -1537,19 +1540,20 @@ premier,SoCal North,2026 Fall,12/13/2026,7:00 pm PT,Montclair Academy FC,Santa A
 premier,Florida West,2026 Fall,12/13/2026,4:00 pm PT,PCU Pelicans SC,Inter City FC,3,3,Wendell Krinn Technical High School,True,https://premier.upsl.com/teams/pcu-pelicans-sc-976796/
 premier,Mountain West,2026 Fall,12/13/2026,12:00 pm PT,Provo Utah FC,Victoria Azteca SC,1,0,National Play-In Game @Zions Bank Training Center,True,https://premier.upsl.com/teams/provo-utah-fc-429398/
 premier,Las Vegas,2026 Fall,12/13/2026,2:00 pm PT,RSL Arizona,Las Vegas United,1,2,National Play-In Game @Apollo High School,True,https://premier.upsl.com/teams/las-vegas-united-109795/
-premier,Texas South,2026 Fall,12/19/2026,TBD,Aurora FC,Atletico Dallas II,,,National Round of 32 - TBD,False,https://premier.upsl.com/teams/aurora-fc-40453/
-premier,Washington,2026 Fall,12/19/2026,TBD,Deportivo Rose City,Seagam FC,,,National Round of 32 - TBD,False,https://premier.upsl.com/teams/seagam-fc-260804/
-premier,Florida South - South,2026 Fall,12/19/2026,3:00 pm PT,Inter Miami CF Academy,Florida Soccer Soldiers,,,Florida South Final @Chase Stadium,False,https://premier.upsl.com/teams/inter-miami-cf-academy-475939/
-premier,Florida West,2026 Fall,12/19/2026,4:00 pm PT,Lakeland United,PCU Pelicans SC,,,Florida West Final @Bryant Stadium,False,https://premier.upsl.com/teams/pcu-pelicans-sc-976796/
-premier,West Texas - New Mexico,2026 Fall,12/19/2026,TBD,Locomotive FC,Kingdom FC,,,National Round of 32 - TBD,False,https://premier.upsl.com/teams/el-paso-locomotive-fc-822213/
-premier,Ohio/Indy,2026 Fall,12/19/2026,3:00 pm PT,Manu Ledesma Academy,Detroit United,,,National Round of 32 @Xavier University,False,https://premier.upsl.com/teams/manu-ledesma-academy-950870/
-premier,Florida Central,2026 Fall,12/19/2026,3:00 pm PT,Montverde Academy,FC America Spurs,,,Florida Central Final @Dan Newlin Injury Attorney Stadium,False,https://premier.upsl.com/teams/montverde-academy-223028/
+premier,Texas South,2026 Fall,12/19/2026,12:00 pm PT,Aurora FC,Atletico Dallas II,3,2,National Round of 32 @Crossbar Academy Sport Complex,True,https://premier.upsl.com/teams/aurora-fc-40453/
+premier,Washington,2026 Fall,12/19/2026,2:30 pm PT,Deportivo Rose City,Seagam FC,5,1,National Round of 32 @Eastside Timbers Complex,True,https://premier.upsl.com/teams/seagam-fc-260804/
+premier,Florida South - South,2026 Fall,12/19/2026,3:00 pm PT,Inter Miami CF Academy,Florida Soccer Soldiers,5,0,Florida South Final @Chase Stadium,True,https://premier.upsl.com/teams/inter-miami-cf-academy-475939/
+premier,Florida West,2026 Fall,12/19/2026,4:00 pm PT,Lakeland United,PCU Pelicans SC,0,2,Florida West Final @Bryant Stadium,True,https://premier.upsl.com/teams/pcu-pelicans-sc-976796/
+premier,West Texas - New Mexico,2026 Fall,12/19/2026,5:00 pm PT,Locomotive FC,Kingdom FC,4,0,National Round of 32 @Andress High School,True,https://premier.upsl.com/teams/el-paso-locomotive-fc-822213/
+premier,Ohio/Indy,2026 Fall,12/19/2026,3:00 pm PT,Manu Ledesma Academy,Detroit United,3,1,National Round of 32 @Xavier University,True,https://premier.upsl.com/teams/manu-ledesma-academy-950870/
+premier,Florida Central,2026 Fall,12/19/2026,3:00 pm PT,Montverde Academy,FC America Spurs,1,1,Florida Central Final @Dan Newlin Injury Attorney Stadium,True,https://premier.upsl.com/teams/montverde-academy-223028/
 premier,Mountain West,2026 Fall,12/19/2026,TBD,Provo Utah FC,Las Vegas United,,,National Round of 32 - TBD,False,https://premier.upsl.com/teams/provo-utah-fc-429398/
-premier,SoCal North,2026 Fall,12/19/2026,6:00 pm PT,Real San Juan SC,Montclair Academy FC,,,National Round of 32 @Placer Valley Sports Complex,False,https://premier.upsl.com/teams/montclair-academy-fc-528674/
-premier,SoCal South,2026 Fall,12/19/2026,TBD,Temecula FC,ASC Antelope Valley,,,National Round of 32 - TBD,False,https://premier.upsl.com/teams/temecula-fc-730112/
-premier,NE-SD-IA,2026 Fall,12/20/2026,12:00 pm PT,Chicago Nation FC,Omaha Street Futbol Club,,,National Round of 32 @The MAC,False,https://premier.upsl.com/teams/omaha-street-futbol-club-874654/
-premier,Mid-Atlantic South,2026 Fall,12/20/2026,12:00 pm PT,South Carolina Surf,Pachuca Georgia,,,National Round of 32 @Shea Family Fields,False,https://premier.upsl.com/teams/south-carolina-surf-842651/
-premier,KY - TN,2026 Fall,12/20/2026,1:00 pm PT,Tennessee Tempo FC,Georgia Revolution FC,,,National Round of 32 @Siegel High School,False,https://premier.upsl.com/teams/tennessee-tempo-fc-514627/
+premier,SoCal North,2026 Fall,12/19/2026,6:00 pm PT,Real San Juan SC,Montclair Academy FC,0,0,National Round of 32 @Placer Valley Sports Complex,True,https://premier.upsl.com/teams/montclair-academy-fc-528674/
+premier,SoCal South,2026 Fall,12/19/2026,12:00 pm PT,Temecula FC,ASC Antelope Valley,2,2,National Round of 32 @Murrieta Valley High School,True,https://premier.upsl.com/teams/temecula-fc-730112/
+premier,NE-SD-IA,2026 Fall,12/20/2026,12:00 pm PT,Chicago Nation FC,Omaha Street Futbol Club,6,0,National Round of 32 @The MAC,True,https://premier.upsl.com/teams/omaha-street-futbol-club-874654/
+premier,Mountain West,2026 Fall,12/20/2026,12:00 pm PT,Provo Utah FC,Las Vegas United,4,2,National Round of 32 @Lakeside Sports Park,True,https://premier.upsl.com/teams/provo-utah-fc-429398/
+premier,Mid-Atlantic South,2026 Fall,12/20/2026,12:00 pm PT,South Carolina Surf,Pachuca Georgia,2,0,National Round of 32 @Shea Family Fields,True,https://premier.upsl.com/teams/south-carolina-surf-842651/
+premier,KY - TN,2026 Fall,12/20/2026,1:00 pm PT,Tennessee Tempo FC,Georgia Revolution FC,3,2,National Round of 32 @Siegel High School,True,https://premier.upsl.com/teams/tennessee-tempo-fc-514627/
 premier,Gulf Coast,2026 Fall,Postponed,,1859 FC,NOLA Athletic FC,0,0,City Park Pan Am Stadium,True,https://premier.upsl.com/teams/nola-athletic-fc-940724/
 premier,Florida South - South,2026 Fall,Postponed,,Athletum Miami FC,Miami FC U20,0,0,UPSL Stadium,True,https://premier.upsl.com/teams/miami-fc-u20-66603/
 premier,Florida Central,2026 Fall,Postponed,,Brevard SC,Harbor City FC,0,0,Palm Bay High School,True,https://premier.upsl.com/teams/harbor-city-fc-260506/

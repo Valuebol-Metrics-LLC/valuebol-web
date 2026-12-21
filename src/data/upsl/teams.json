@@ -1130,6 +1130,16 @@
   "logo": "logos/mako-soccer-club.png"
  },
  {
+  "id": "17896",
+  "name": "Palm Beach Flames SC",
+  "slug": "palm-beach-flames-sc",
+  "conference": "Florida South - North",
+  "division": "premier",
+  "upsl": "https://premier.upsl.com/teams/palm-beach-flames-sc-17896/",
+  "logo_source": "https://upsl.com/wp-content/uploads/sites/5/2022/05/084917-3.jpg",
+  "logo": "logos/palm-beach-flames-sc.png"
+ },
+ {
   "id": "401433",
   "name": "Parkland Soccer Club",
   "slug": "parkland-soccer-club",
